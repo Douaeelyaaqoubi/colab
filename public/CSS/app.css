@@ -1,0 +1,291 @@
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background: #f9fafb;
+        color: #404d5f;
+    }
+    
+
+    .menu :first-child span{
+        background-color: #ffffff;
+        border-radius: 3px;
+        padding-inline: 5%;
+        justify-content: center;
+        color:#878484 ;
+    }
+    
+    .s{
+        display: flex;
+    }
+    .spam{
+        background:#dc2626; border-radius:12px; color:#fff; padding: 0 6px; margin-left: 6px; font-size:12px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        width: 250px;
+        background: #f2f2f2;
+        border-right: 1px solid #e5e7eb;
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        /* animation: 2s;
+        position: absolute; */
+        /* left: -100%; */
+        /* transition: all 0.5s;
+        height: 100vh; */
+    }
+    .logo {
+        font-weight: 700;
+        font-size: 22px;
+        color: #1b1b1e;
+        user-select: none;
+    }
+    .search-container input {
+        width: 100%;
+        padding: 8px 10px;
+        border-radius: 6px;
+        border: 1px solid #d1d5db;
+        margin-bottom: 10px;
+    }
+
+
+    .svg{
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 3%;
+    }
+    .menu {
+        flex-grow: 1;
+        padding-top: 10px;
+    }
+    .menu a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #6b7280;
+        text-decoration: none;
+        padding: 8px 5px;
+        margin-bottom: 10px;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+    
+    .menu a:hover {
+        background: #e0e7ff;
+        color: #4338ca;
+    }
+    .group-title {
+        font-size: 12px;
+        font-weight: 600;
+        color: #9ca3af;
+        margin-top: 20px;
+        margin-bottom: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .group-title button {
+        background: none;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+        color: #4338ca;
+    }
+    /* Main Content */
+    .main-content {
+        flex-grow: 1;
+        padding: 25px 40px;
+        background-color: #78350f;
+
+    }
+    /* Breadcrumb and Title */
+    .breadcrumb {
+        font-size: 13px;
+        color: #6b7280;
+        margin-bottom: 10px;
+    }
+    .breadcrumb span {
+        margin-right: 6px;
+    }
+    .breadcrumb .separator {
+        margin: 0 6px;
+    }
+    h1 {
+        font-weight: 700;
+        font-size: 28px;
+        margin: 0 0 20px 0;
+    }
+    /* Action Buttons */
+    .actions {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+    .actions button {
+        background: white;
+        border: 1px solid #d1d5db;
+        padding: 7px 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+    .actions button:hover {
+        background: #4338ca;
+        color: white;
+        border-color: #4338ca;
+    }
+    /* Table */
+    table {
+        border-collapse: collapse;
+        font-size: 14px;
+    }
+
+    
+    thead tr {
+        background: #f3f4f6;
+        color: #6b7280;
+        text-align: left;
+    }
+    thead th {
+        font-weight: 600;
+        padding: 40px;
+    }
+    tbody tr {
+        border-bottom: 1px solid #e5e7eb;
+    }
+    tbody tr:hover {
+        background: #f9fafb;
+    }
+    td {
+        padding: 12px 20px;
+        vertical-align: middle;
+    }
+
+
+    /* Checkbox */
+    input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+        cursor: pointer;
+    }
+    /* Company cell icons and text */
+    .company-cell {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .company-icon {
+        width: 20px;
+        height: 20px;
+    }
+    /* Contact person with avatar */
+    .contact-cell {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .avatar {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+    /* Email and links */
+    a.link {
+        color: #4338ca;
+        text-decoration: none;
+    }
+    a.link:hover {
+        text-decoration: underline;
+    }
+    /* Badge styles for Type of Partner and Tier */
+    .badge {
+        padding: 3px 10px;
+        border-radius: 14px;
+        font-size: 12px;
+        font-weight: 600;
+        display: inline-block;
+    }
+    .type-partner {
+        background: #e0e7ff;
+        color: #4338ca;
+    }
+    .tier1 {
+        background: #d1fae5;
+        color: #047857;
+    }
+    .tier2 {
+        background: #fee2e2;
+        color: #b91c1c;
+    }
+    .tier3 {
+        background: #fae8ff;
+        color: #8b5cf6;
+    }
+    .tier4 {
+        background: #fef3c7;
+        color: #78350f;
+    }
+    .tier5 {
+        background: #e0e7ff;
+        color: #4338ca;
+    }
+
+
+.logo1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+/* chekbox */
+#x{
+    display: none;
+}
+.humber {
+    display: none;
+}
+
+
+
+
+
+
+
+
+@media (max-width: 430px){
+        .sidebar{
+            display: none;
+        }
+        .sidebar .logo1 svg{
+            display: initial;
+        }
+
+        
+        #x:checked ~ .sidebar {
+            display: initial;
+            left: 0;
+        }
+        .humber {
+            padding-top: 5px;
+            display: initial;
+            position: absolute;
+            right:10px;
+        }
+
+       table{
+        /* width: 50px !important; */
+        overflow-x: scroll !important;
+       }
+}
